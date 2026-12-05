@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"href="index.css">
+    <title>Dashboard-- StudentHub</title>
+</head>
+<body>
+
+    <main class="main-container">
+        <h1>StudentHub Dashboard</h1>
+    <div class="search-box">
+    <img src="/images/search.svg">
+    <input type="text" placeholder="try 'Biola' or biola"class='search-input'>
+    </div>
+
+    <form class="container">
+        <label for="name">Name</label>
+        <input type="text" placeholder="type your name"class="student-name"required>
+        <label for="course">Course</label>
+        <input type="text"class='student-course'required>
+        <label for="email">Email</label>
+        <input type="email"class='student-email'required>
+        <small class="feedbackMsg"></small>
+        <button class="submit">Submit</button>
+    </form>
+
+     <div class="chart">
+        <canvas id="my-chart"></canvas>
+    </div>
+    
+    <div class="student-list"></div>
+    <div class="render-summary">
+        <p class="total">Total Students: 0</p>
+        <p class="active">Active Students: 0</p>
+        <p class="inactive">Inactive Students: 0</p>
+    </div>
+   
+    </main>
+    <script src="https:/cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
